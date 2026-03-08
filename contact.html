@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - لوفينغ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+<img src="images/services/logo.jpg" class="logo-icon" alt="Loving Homes Logo">
+                <span class="logo-text">  لوفينغ هومز</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html">الحجز</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>اتصل بنا</h1>
+            <p>نحن هنا للإجابة عن استفساراتك</p>
+        </div>
+    </section>
+
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>العنوان</h3>
+                    <p>منطقة كولون، هونج كونج</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>الهاتف</h3>
+                    <p>+852 1234 5678</p>
+                    <p>+852 8765 4321 (طوارئ)</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>البريد الإلكتروني</h3>
+                    <p>info@loving.com</p>
+                    <p>booking@loving.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">⏰</div>
+                    <h3>ساعات العمل</h3>
+                    <p>السبت - الخميس: 8ص - 8م</p>
+                    <p>الجمعة: 2م - 8م</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-container">
+                <h2>أرسل لنا رسالة</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">الموضوع *</label>
+                        <select id="subject" required>
+                            <option value="">-- اختر الموضوع --</option>
+                            <option value="booking">استفسار عن حجز</option>
+                            <option value="services">استفسار عن خدمات</option>
+                            <option value="custom">باقة مخصصة</option>
+                            <option value="other">أخرى</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">الرسالة *</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2>موقعنا</h2>
+            <div class="map-placeholder">
+                <p>📍 شارع الكلاب، كولون، هونج كونج</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h4>لوفينغ</h4>
+                    <p>أفضل منتجع للكلاب في هونج كونج.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>اتصل بنا</h4>
+                    <ul>
+                        <li>📞 +852 1234 5678</li>
+                        <li>✉️ info@loving.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 لوفينغ - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+<div class="accessibility-panel" id="accessibilityPanel">
+ 
+    <button class="accessibility-toggle" id="accessibilityToggle" aria-label="فتح إعدادات الوصول">
+        <span>🌐</span>
+        <span>إعدادات الوصول</span>
+    </button>
+ 
+    <div class="accessibility-menu" id="accessibilityMenu">
+        <h3>إعدادات الوصول</h3>
+        <p class="accessibility-note">هذه الإعدادات ستنطبق على جميع صفحات الموقع</p>
+        <!-- ===== قسم الترجمة - داخل الإعدادات ===== -->
+        <!-- ===== ترجمة الموقع (أضيفت هنا بكل بساطة) ===== -->
+        <div class="accessibility-section">
+            <h4>🌍 ترجمة الموقع</h4>
+            <p class="section-note">اختر لغتك المفضلة</p>
+            <!-- هذا المكان اللي رح تظهر فيه ترجمة Google -->
+            <div id="google_translate_element" class="google-translate-wrapper"></div>
+        </div>
+        <!-- قسم قراءة النص بصوت -->
+<div class="accessibility-section">
+    <h4>🔊 قراءة النص بصوت</h4>
+    
+    <!-- أزرار التحكم -->
+    <!-- أزرار التحكم بالقراءة -->
+<div class="tts-controls">
+    <button onclick="onStartReading()" class="tts-btn tts-play">
+        <span>▶️</span> قراءة النص المحدد
+    </button>
+    
+    <button onclick="onStopReading()" class="tts-btn tts-stop">
+        <span>⏹️</span> إيقاف
+    </button>
+    
+    <button onclick="onReadPageAloud()" class="tts-btn tts-read-all">
+        <span>🔊</span> قراءة الصفحة كاملة
+    </button>
+</div>
+    
+    <!-- التحكم بالسرعة -->
+    <div class="tts-speed">
+        <label>سرعة القراءة:</label>
+        <div class="speed-buttons">
+            <button onclick="setSpeed(0.8)" class="speed-btn">بطيء</button>
+            <button onclick="setSpeed(1)" class="speed-btn active">عادي</button>
+            <button onclick="setSpeed(1.3)" class="speed-btn">سريع</button>
+        </div>
+    </div>
+    
+    <!-- اختيار الصوت -->
+    <div class="tts-voice">
+        <label>اختيار الصوت:</label>
+        <select id="voiceSelect" class="voice-select" onchange="changeVoice(this.value)">
+            <option value="">الصوت الافتراضي</option>
+        </select>
+    </div>
+    
+    <!-- مؤشر القراءة -->
+    <div id="readingHighlight" class="reading-highlight"></div>
+</div>
+        <!-- حجم الخط -->
+        <div class="accessibility-section">
+            <h4>حجم الخط</h4>
+            <div class="btn-group">
+                <button onclick="changeFontSize('small')" class="accessibility-btn" aria-label="تصغير الخط">أ</button>
+                <button onclick="changeFontSize('normal')" class="accessibility-btn active" aria-label="حجم خط عادي">أ</button>
+                <button onclick="changeFontSize('large')" class="accessibility-btn" aria-label="تكبير الخط">أ</button>
+                <button onclick="changeFontSize('xlarge')" class="accessibility-btn" aria-label="تكبير الخط جداً">أ</button>
+            </div>
+        </div>
+        
+        <!-- تباين الألوان -->
+        <div class="accessibility-section">
+            <h4>تباين الألوان</h4>
+            <div class="btn-group">
+                <button onclick="setContrast('normal')" class="accessibility-btn active" aria-label="تباين عادي">عادي</button>
+                <button onclick="setContrast('high')" class="accessibility-btn" aria-label="تباين عالي">عالي</button>
+                <button onclick="setContrast('dark')" class="accessibility-btn" aria-label="وضع مظلم">مظلم</button>
+                <button onclick="setContrast('light')" class="accessibility-btn" aria-label="وضع فاتح">فاتح</button>
+            </div>
+        </div>
+        
+        <!-- تباعد الأسطر -->
+        <div class="accessibility-section">
+            <h4>تباعد الأسطر</h4>
+            <div class="btn-group">
+                <button onclick="setLineSpacing('normal')" class="accessibility-btn active" aria-label="تباعد عادي">عادي</button>
+                <button onclick="setLineSpacing('wide')" class="accessibility-btn" aria-label="تباعد واسع">واسع</button>
+                <button onclick="setLineSpacing('extra-wide')" class="accessibility-btn" aria-label="تباعد واسع جداً">واسع جداً</button>
+            </div>
+        </div>
+        
+        <!-- نوع الخط -->
+        <div class="accessibility-section">
+            <h4>نوع الخط</h4>
+            <div class="btn-group">
+                <button onclick="setFontFamily('normal')" class="accessibility-btn active" aria-label="خط عادي">عادي</button>
+                <button onclick="setFontFamily('dyslexic')" class="accessibility-btn" aria-label="خط لعسر القراءة">عسر القراءة</button>
+            </div>
+        </div>
+        
+        <!-- إيقاف الحركات -->
+        <div class="accessibility-section">
+            <h4>الحركات</h4>
+            <label class="switch">
+                <input type="checkbox" id="reduceMotion" onchange="toggleMotion()">
+                <span class="slider"></span>
+            </label>
+            <span>إيقاف الحركات</span>
+        </div>
+        
+        <!-- تمييز الروابط -->
+        <div class="accessibility-section">
+            <h4>تمييز الروابط</h4>
+            <label class="switch">
+                <input type="checkbox" id="highlightLinks" onchange="toggleLinkHighlight()">
+                <span class="slider"></span>
+            </label>
+            <span>تمييز الروابط</span>
+        </div>
+        
+        <!-- رسالة تلقائية -->
+        <div class="accessibility-auto-save">
+            <p>✨ الإعدادات تحفظ تلقائياً</p>
+        </div>
+        
+        <!-- إعادة تعيين -->
+        <div class="accessibility-section">
+            <button onclick="resetAccessibility()" class="accessibility-reset-btn">إعادة تعيين الإعدادات</button>
+        </div>
+    </div>
+</div>
+<!-- ======================================== -->
+<!-- نظام الترجمة المحسن - يحفظ اللغة في كل الصفحات -->
+<!-- ======================================== -->
+
+<!-- السكريبت التنفيذي - يوضع أولاً -->
+<script>
+    // هذا السكريبت ينفذ فوراً قبل أي شيء
+    (function() {
+        // استرجاع اللغة المحفوظة
+        const savedLang = localStorage.getItem('googleTranslateLanguage');
+        if (savedLang) {
+            // تطبيق اللغة على الكوكيز
+            document.cookie = savedLang + '; path=/; max-age=86400';
+            console.log('✅ تم استرجاع اللغة:', savedLang);
+            
+            // تخزين مؤقت للصفحة الحالية
+            sessionStorage.setItem('currentLang', savedLang);
+        }
+    })();
+</script>
+
+<!-- دالة ترجمة Google -->
+<script type="text/javascript">
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'ar',
+            includedLanguages: 'ar,en,zh-CN,fr,es,de,hi,ur',
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false,
+            multilanguagePage: true
+        }, 'google_translate_element');
+        
+        console.log('✅ تم تحميل ترجمة Google');
+        
+        // تطبيق اللغة المحفوظة بعد تحميل الترجمة
+        setTimeout(function() {
+            const savedLang = localStorage.getItem('googleTranslateLanguage');
+            if (savedLang && !sessionStorage.getItem('translationApplied')) {
+                document.cookie = savedLang + '; path=/; max-age=86400';
+                sessionStorage.setItem('translationApplied', 'true');
+                
+                // إعادة تحميل الصفحة مرة واحدة فقط لتطبيق الترجمة
+                if (window.location.pathname.includes('index.html') || window.location.pathname === '/') {
+                    location.reload();
+                }
+            }
+        }, 2000);
+    }
+</script>
+
+<!-- سكريبت Google Translate -->
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- ملف main.js -->
+<script src="js/main.js"></script></body>
+</html>

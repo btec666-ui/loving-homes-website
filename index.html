@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+ <script>
+(function() {
+  const savedLang = localStorage.getItem('googleTranslateLanguage');
+  if (savedLang) {
+    document.cookie = savedLang + '; path=/; max-age=31536000';
+    sessionStorage.setItem('currentLanguage', savedLang);
+  }
+})();
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ - منتجع الكلاب الفاخر في هونج كونج</title>
+    <!-- خط لعسر القراءة -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/open-dyslexic-regular.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- الشريط العلوي -->
+    <header>
+        <div class="container">
+            <div class="logo">
+<img src="images/services/logo.jpg" class="logo-icon" alt="Loving Homes Logo">
+                <span class="logo-text">لوفينغ هومز</span>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html">الحجز</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero">
+        <div class="container">
+            <h1>منتجع فاخر لكلابك في هونج كونج</h1>
+            <p class="hero-subtitle">نقدم أفضل خدمات الرعاية والإقامة في بيئة آمنة وممتعة</p>
+            <div class="hero-buttons">
+                <a href="booking.html" class="btn btn-primary btn-large">احجز الآن</a>
+                <a href="services.html" class="btn btn-outline-light btn-large">اكتشف خدماتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات مع الصور -->
+    <section class="services">
+        <div class="container">
+            <h2>خدماتنا المتميزة</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="images/services/spa.jpg" alt="صالة استحمام" onerror="this.src='https://via.placeholder.com/400x250?text=صالة+استحمام'">
+                    <div class="service-content">
+                        <h3>صالة استحمام ومنتجع</h3>
+                        <p>حمامات فاخرة ومساج للكلاب</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/rooms.jpg" alt="غرف فاخرة" onerror="this.src='https://via.placeholder.com/400x250?text=غرف+فاخرة'">
+                    <div class="service-content">
+                        <h3>غرف فاخرة</h3>
+                        <p>تدفئة وتبريد تحت الأرضية وتلفزيون</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/transport.jpg" alt="خدمة التوصيل" onerror="this.src='https://via.placeholder.com/400x250?text=خدمة+التوصيل'">
+                    <div class="service-content">
+                        <h3>خدمة التوصيل</h3>
+                        <p>توصيل آمن من وإلى المكان</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/pasture.jpg" alt="مراعي خارجية" onerror="this.src='https://via.placeholder.com/400x250?text=مراعي+خارجية'">
+                    <div class="service-content">
+                        <h3>مراعي خارجية آمنة</h3>
+                        <p>مساحات خضراء واسعة للعب</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/vet.jpg" alt="خدمات بيطرية" onerror="this.src='https://via.placeholder.com/400x250?text=خدمات+بيطرية'">
+                    <div class="service-content">
+                        <h3>خدمات بيطرية 24/7</h3>
+                        <p>طبيب بيطري متاح طول الوقت</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/camera.jpg" alt="مراقبة" onerror="this.src='https://via.placeholder.com/400x250?text=مراقبة+بالكاميرات'">
+                    <div class="service-content">
+                        <h3>مراقبة مباشرة</h3>
+                        <p>كاميرات لمشاهدة كلبك</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/forest.jpg" alt="تنشئة في الغابات" onerror="this.src='https://via.placeholder.com/400x250?text=تنشئة+في+الغابات'">
+                    <div class="service-content">
+                        <h3>التنشئة في الغابات</h3>
+                        <p>جولات في الطبيعة لتحفيز الحواس</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/grass.jpg" alt="مساحة عشب خاصة" onerror="this.src='https://via.placeholder.com/400x250?text=مساحة+عشب+خاصة'">
+                    <div class="service-content">
+                        <h3>مساحة عشب خاصة</h3>
+                        <p>حديقة خاصة لكل كلب</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="images/services/playground.jpg" alt="حظيرة لعب" onerror="this.src='https://via.placeholder.com/400x250?text=حظيرة+لعب+داخلية'">
+                    <div class="service-content">
+                        <h3>حظيرة لعب داخلية</h3>
+                        <p>مكان مغلق ومكيف للعب</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الباقات (بدون صور) -->
+    <section class="packages">
+        <div class="container">
+            <h2>باقات الإقامة</h2>
+            <div class="packages-grid">
+                <div class="package-card featured">
+                    <div class="badge">الأكثر طلباً</div>
+                    <h3>الباقة المميزة</h3>
+                    <div class="price">500 HKD<small>/اليوم</small></div>
+                    <ul class="features">
+                        <li>✓ 4 مشاوير يومياً</li>
+                        <li>✓ مساحة عشب خاصة</li>
+                        <li>✓ تحديثات وصور يومية</li>
+                        <li>✓ مكافآت مخصصة</li>
+                    </ul>
+                    <a href="booking.html?package=premium" class="btn btn-primary">اختر الباقة</a>
+                </div>
+                <div class="package-card">
+                    <h3>الباقة الكلاسيكية</h3>
+                    <div class="price">350 HKD<small>/اليوم</small></div>
+                    <ul class="features">
+                        <li>✓ 3 مشاوير يومياً</li>
+                        <li>✓ حظيرة لعب داخلية</li>
+                        <li>✓ منطقة استرخاء</li>
+                        <li>✓ جلسة عناية</li>
+                    </ul>
+                    <a href="booking.html?package=classic" class="btn btn-outline">اختر الباقة</a>
+                </div>
+                <div class="package-card">
+                    <h3>باقة اليوم</h3>
+                    <div class="price">200 HKD<small>/اليوم</small></div>
+                    <ul class="features">
+                        <li>✓ مشيان يومياً</li>
+                        <li>✓ منطقة لعب خارجية</li>
+                        <li>✓ مسار رشاقة</li>
+                        <li>✓ حفرة رمل</li>
+                    </ul>
+                    <a href="booking.html?package=day" class="btn btn-outline">اختر الباقة</a>
+                </div>
+            </div>
+            <div class="custom-package">
+                <h3>باقات مخصصة للإقامات الطويلة</h3>
+                <p>للكلاب ذات الاحتياجات الخاصة أو الإقامات أكثر من أسبوع</p>
+                <a href="contact.html" class="btn btn-light">تواصل معنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- معاينة سريعة للمتجر -->
+    <section class="shop-preview">
+        <div class="container">
+            <h2>منتجات مميزة لكلبك</h2>
+            <div class="shop-grid">
+                <div class="product-mini">
+                    <h3>طعام فاخر</h3>
+                    <p class="price">250 HKD</p>
+                    <a href="shop.html" class="btn btn-small">عرض</a>
+                </div>
+                <div class="product-mini">
+                    <h3>شامبو طبيعي</h3>
+                    <p class="price">120 HKD</p>
+                    <a href="shop.html" class="btn btn-small">عرض</a>
+                </div>
+                <div class="product-mini">
+                    <h3>ألعاب تفاعلية</h3>
+                    <p class="price">85 HKD</p>
+                    <a href="shop.html" class="btn btn-small">عرض</a>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="shop.html" class="btn btn-outline">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- آراء العملاء -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>ماذا يقول عملاؤنا</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"منتج رائع، كلبي استمتع جداً. الفريق محترف والمكان نظيف"</p>
+                    <div class="author">
+                        <strong>أحمد محمد</strong>
+                        <span>هونج كونج</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"خدمة ممتازة والتواصل رائع. أحببت فكرة الكاميرات لمتابعة كلبي"</p>
+                    <div class="author">
+                        <strong>سارة عبدالله</strong>
+                        <span>كولون</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="rating">⭐⭐⭐⭐</div>
+                    <p>"مكان نظيف وآمن. سأكرر التجربة بالتأكيد"</p>
+                    <div class="author">
+                        <strong>محمد علي</strong>
+                        <span>هونج كونج</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- النشرة البريدية -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>اشترك في نشرتنا البريدية</h3>
+                <p>احصل على آخر العروض والنصائح للعناية بكلبك</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشتراك</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h4>لوفينغ</h4>
+                    <p>أفضل منتجع للكلاب في هونج كونج، نقدم رعاية فاخرة في بيئة آمنة وممتعة.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="shop.html">المتجر</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>اتصل بنا</h4>
+                    <ul>
+                        <li>📍 شارع الكلاب، كولون، هونج كونج</li>
+                        <li>📞 +852 1234 5678</li>
+                        <li>✉️ info@loving.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 لوفينغ - جميع الحقوق محفوظة | الطالب: W84398A</p>
+            </div>
+        </div>
+    </footer>
+<!-- لوحة إعدادات الوصول - تظهر فقط في الرئيسية -->
+<div class="accessibility-panel" id="accessibilityPanel">
+ 
+    <button class="accessibility-toggle" id="accessibilityToggle" aria-label="فتح إعدادات الوصول">
+        <span>🌐</span>
+        <span>إعدادات الوصول</span>
+    </button>
+ 
+    <div class="accessibility-menu" id="accessibilityMenu">
+        <h3>إعدادات الوصول</h3>
+        <p class="accessibility-note">هذه الإعدادات ستنطبق على جميع صفحات الموقع</p>
+        <!-- ===== قسم الترجمة - داخل الإعدادات ===== -->
+        <!-- ===== ترجمة الموقع (أضيفت هنا بكل بساطة) ===== -->
+        <div class="accessibility-section">
+            <h4>🌍 ترجمة الموقع</h4>
+            <p class="section-note">اختر لغتك المفضلة</p>
+            <!-- هذا المكان اللي رح تظهر فيه ترجمة Google -->
+            <div id="google_translate_element" class="google-translate-wrapper"></div>
+        </div>
+        <!-- قسم قراءة النص بصوت -->
+<div class="accessibility-section">
+    <h4>🔊 قراءة النص بصوت</h4>
+    
+    <!-- أزرار التحكم -->
+    <!-- أزرار التحكم بالقراءة -->
+<div class="tts-controls">
+    <button onclick="onStartReading()" class="tts-btn tts-play">
+        <span>▶️</span> قراءة النص المحدد
+    </button>
+    
+    <button onclick="onStopReading()" class="tts-btn tts-stop">
+        <span>⏹️</span> إيقاف
+    </button>
+    
+    <button onclick="onReadPageAloud()" class="tts-btn tts-read-all">
+        <span>🔊</span> قراءة الصفحة كاملة
+    </button>
+</div>
+
+    
+    
+    <!-- التحكم بالسرعة -->
+    <div class="tts-speed">
+        <label>سرعة القراءة:</label>
+        <div class="speed-buttons">
+            <button onclick="setSpeed(0.8)" class="speed-btn">بطيء</button>
+            <button onclick="setSpeed(1)" class="speed-btn active">عادي</button>
+            <button onclick="setSpeed(1.3)" class="speed-btn">سريع</button>
+        </div>
+    </div>
+    
+    <!-- اختيار الصوت -->
+    <div class="tts-voice">
+        <label>اختيار الصوت:</label>
+        <select id="voiceSelect" class="voice-select" onchange="changeVoice(this.value)">
+            <option value="">الصوت الافتراضي</option>
+        </select>
+    </div>
+    
+    <!-- مؤشر القراءة -->
+    <div id="readingHighlight" class="reading-highlight"></div>
+</div>
+        <!-- حجم الخط -->
+        <div class="accessibility-section">
+            <h4>حجم الخط</h4>
+            <div class="btn-group">
+                <button onclick="changeFontSize('small')" class="accessibility-btn" aria-label="تصغير الخط">أ</button>
+                <button onclick="changeFontSize('normal')" class="accessibility-btn active" aria-label="حجم خط عادي">أ</button>
+                <button onclick="changeFontSize('large')" class="accessibility-btn" aria-label="تكبير الخط">أ</button>
+                <button onclick="changeFontSize('xlarge')" class="accessibility-btn" aria-label="تكبير الخط جداً">أ</button>
+            </div>
+        </div>
+        
+        <!-- تباين الألوان -->
+        <div class="accessibility-section">
+            <h4>تباين الألوان</h4>
+            <div class="btn-group">
+                <button onclick="setContrast('normal')" class="accessibility-btn active" aria-label="تباين عادي">عادي</button>
+                <button onclick="setContrast('high')" class="accessibility-btn" aria-label="تباين عالي">عالي</button>
+                <button onclick="setContrast('dark')" class="accessibility-btn" aria-label="وضع مظلم">مظلم</button>
+                <button onclick="setContrast('light')" class="accessibility-btn" aria-label="وضع فاتح">فاتح</button>
+            </div>
+        </div>
+        
+        <!-- تباعد الأسطر -->
+        <div class="accessibility-section">
+            <h4>تباعد الأسطر</h4>
+            <div class="btn-group">
+                <button onclick="setLineSpacing('normal')" class="accessibility-btn active" aria-label="تباعد عادي">عادي</button>
+                <button onclick="setLineSpacing('wide')" class="accessibility-btn" aria-label="تباعد واسع">واسع</button>
+                <button onclick="setLineSpacing('extra-wide')" class="accessibility-btn" aria-label="تباعد واسع جداً">واسع جداً</button>
+            </div>
+        </div>
+        
+        <!-- نوع الخط -->
+        <div class="accessibility-section">
+            <h4>نوع الخط</h4>
+            <div class="btn-group">
+                <button onclick="setFontFamily('normal')" class="accessibility-btn active" aria-label="خط عادي">عادي</button>
+                <button onclick="setFontFamily('dyslexic')" class="accessibility-btn" aria-label="خط لعسر القراءة">عسر القراءة</button>
+            </div>
+        </div>
+        
+        <!-- إيقاف الحركات -->
+        <div class="accessibility-section">
+            <h4>الحركات</h4>
+            <label class="switch">
+                <input type="checkbox" id="reduceMotion" onchange="toggleMotion()">
+                <span class="slider"></span>
+            </label>
+            <span>إيقاف الحركات</span>
+        </div>
+        
+        <!-- تمييز الروابط -->
+        <div class="accessibility-section">
+            <h4>تمييز الروابط</h4>
+            <label class="switch">
+                <input type="checkbox" id="highlightLinks" onchange="toggleLinkHighlight()">
+                <span class="slider"></span>
+            </label>
+            <span>تمييز الروابط</span>
+        </div>
+        
+        <!-- رسالة تلقائية -->
+        <div class="accessibility-auto-save">
+            <p>✨ الإعدادات تحفظ تلقائياً</p>
+        </div>
+        
+        <!-- إعادة تعيين -->
+        <div class="accessibility-section">
+            <button onclick="resetAccessibility()" class="accessibility-reset-btn">إعادة تعيين الإعدادات</button>
+        </div>
+    </div>
+</div>
+ 
+<!-- السكريبتات - بالترتيب الصحيح -->
+<!-- ======================================== -->
+
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ar',
+      includedLanguages: 'ar,en,zh-CN,fr,es,de,hi,ur',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+      autoDisplay: false,
+      multilanguagePage: true
+    }, 'google_translate_element');
+
+    // بعد تحميل الأداة، حاولي إعادة تطبيق اللغة المحفوظة
+    setTimeout(applySavedGoogleLanguage, 1200);
+  }
+
+  // حفظ اللغة المختارة
+  function saveGoogleLanguage() {
+    const cookies = document.cookie.split('; ');
+    const langCookie = cookies.find(row => row.startsWith('googtrans='));
+
+    if (langCookie) {
+      localStorage.setItem('googleTranslateLanguage', langCookie);
+      sessionStorage.setItem('currentLanguage', langCookie);
+      console.log('✅ تم حفظ اللغة:', langCookie);
+    }
+  }
+
+  // استرجاع اللغة المحفوظة قبل تحميل الصفحة
+  function loadGoogleLanguage() {
+    const savedLang = localStorage.getItem('googleTranslateLanguage');
+    if (savedLang) {
+      document.cookie = savedLang + '; path=/; max-age=31536000';
+      sessionStorage.setItem('currentLanguage', savedLang);
+      console.log('✅ تم استرجاع اللغة المحفوظة');
+    }
+  }
+
+  // تطبيق اللغة المحفوظة بعد تحميل Google Translate
+  function applySavedGoogleLanguage() {
+    const savedLang = localStorage.getItem('googleTranslateLanguage');
+    if (!savedLang) return;
+
+    const match = savedLang.match(/\/ar\/(.+)$/);
+    if (!match) return;
+
+    const lang = match[1];
+    const select = document.querySelector('.goog-te-combo');
+
+    if (select && select.value !== lang) {
+      select.value = lang;
+      select.dispatchEvent(new Event('change'));
+      console.log('✅ تم تطبيق اللغة المحفوظة:', lang);
+    }
+  }
+
+  // استرجاع اللغة مباشرة
+  loadGoogleLanguage();
+
+  // حفظ اللغة عند تغييرها
+  document.addEventListener('change', function(e) {
+    if (e.target && e.target.classList.contains('goog-te-combo')) {
+      setTimeout(saveGoogleLanguage, 500);
+    }
+  });
+
+  // حفظها أيضًا قبل مغادرة الصفحة
+  window.addEventListener('beforeunload', saveGoogleLanguage);
+</script>
+
+<!-- سكريبت Google Translate -->
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- ملف main.js -->
+<script src="js/main.js"></script>
+</body>
+</html>

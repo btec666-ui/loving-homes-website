@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إتمام الشراء - لوفينغ هومز</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="images/services/logo.jpg" class="logo-icon" alt="Loving Homes Logo">
+        <span class="logo-text">لوفينغ هومز</span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="shop.html" class="active">المتجر</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>إتمام الشراء</h1>
+      <p>أدخل بياناتك وأكمل طلبك بسهولة</p>
+    </div>
+  </section>
+
+  <section class="checkout-section">
+    <div class="container">
+      <div id="checkoutContent"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2026 لوفينغ هومز - جميع الحقوق محفوظة</p>
+      </div>
+    </div>
+  </footer>
+</script>
+
+<!-- سكريبت Google Translate -->
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem("lovingCart")) || [];
+
+    function renderCheckout(){
+      const container = document.getElementById("checkoutContent");
+
+      if(cart.length === 0){
+        container.innerHTML = `
+          <div class="empty-cart-box">
+            <h2>السلة فارغة</h2>
+            <p>أضف منتجات أولاً قبل إتمام الشراء.</p>
+            <a href="shop.html" class="btn btn-primary">العودة للمتجر</a>
+          </div>
+        `;
+        return;
+      }
+
+      let total = 0;
+      const itemsHTML = cart.map(item => {
+        total += item.price * item.quantity;
+        return `
+          <div class="summary-item">
+            <img src="${item.image}" alt="${item.name}">
+            <div>
+              <h4>${item.name}</h4>
+              <p>اللون: ${item.color}</p>
+              <p>الكمية: ${item.quantity}</p>
+              <p>${item.price * item.quantity} HKD</p>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.innerHTML = `
+        <div class="checkout-grid">
+
+          <div class="checkout-card">
+            <h2>بيانات الطلب</h2>
+
+            <form id="checkoutForm">
+              <div class="checkout-form-grid">
+                <div>
+                  <label>الاسم الكامل</label>
+                  <input type="text" id="fullName" required>
+                </div>
+
+                <div>
+                  <label>رقم الهاتف</label>
+                  <input type="text" id="phone" required>
+                </div>
+
+                <div>
+                  <label>البريد الإلكتروني</label>
+                  <input type="email" id="email" required>
+                </div>
+
+                <div>
+                  <label>طريقة الدفع</label>
+                  <select id="paymentMethod" required>
+                    <option value="">اختر طريقة الدفع</option>
+                    <option>الدفع عند الاستلام</option>
+                    <option>بطاقة ائتمان</option>
+                    <option>تحويل بنكي</option>
+                  </select>
+                </div>
+              </div>
+
+              <div style="margin-top:14px;">
+                <label>العنوان</label>
+                <textarea id="address" required></textarea>
+              </div>
+
+              <div style="margin-top:16px;">
+                <button type="submit" class="btn btn-primary">تأكيد الطلب</button>
+                <a href="shop.html" class="btn btn-outline">العودة للمتجر</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="checkout-card">
+            <h2>ملخص الطلب</h2>
+            <div class="order-summary-list">
+              ${itemsHTML}
+            </div>
+
+            <div class="order-total">
+              الإجمالي: ${total} HKD
+            </div>
+          </div>
+
+        </div>
+      `;
+
+      const form = document.getElementById("checkoutForm");
+      form.addEventListener("submit", function(e){
+        e.preventDefault();
+
+        alert("تم تأكيد الطلب بنجاح ✅");
+
+        localStorage.removeItem("lovingCart");
+        window.location.href = "shop.html";
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", renderCheckout);
+  </script>
+</body>
+</html>
